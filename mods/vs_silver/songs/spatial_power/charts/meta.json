@@ -1,0 +1,137 @@
+{
+ "version": "2.2.4",
+ "songName": "Spatial Power",
+ "artist": "Chitogamess",
+ "charter": "Damon Nightmares, Chitogamess",
+ "offsets": {},
+ "playData": {
+  "songVariations": [],
+  "difficulties": [
+   "easy",
+   "normal",
+   "hard"
+  ],
+  "characters": {
+   "player": "silver-bf",
+   "girlfriend": "silver-gf",
+   "opponent": "silver",
+   "playerVocals": [
+    "silver-bf"
+   ],
+   "opponentVocals": []
+  },
+  "stage": "silver-nightfall",
+  "noteStyle": "silver",
+  "ratings": {
+   "easy": 3,
+   "normal": 7,
+   "hard": 10
+  },
+  "album": "silver"
+ },
+ "generatedBy": "convertir.py",
+ "timeChanges": [
+  {
+   "t": 0.0,
+   "bpm": 160,
+   "n": 4,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 24000.0,
+   "bpm": 250,
+   "n": 3,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 24720.0,
+   "bpm": 238,
+   "n": 3,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 25476.303,
+   "bpm": 160,
+   "n": 4,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 133476.303,
+   "bpm": 241,
+   "n": 2,
+   "d": 4,
+   "bt": [
+    4,
+    4
+   ]
+  },
+  {
+   "t": 133974.228,
+   "bpm": 180,
+   "n": 3,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 134974.228,
+   "bpm": 160,
+   "n": 4,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 158974.228,
+   "bpm": 192,
+   "n": 3,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 159911.728,
+   "bpm": 160,
+   "n": 4,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4,
+    4
+   ]
+  }
+ ]
+}

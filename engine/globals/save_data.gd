@@ -29,35 +29,57 @@ func has_save(file: StringName) -> bool:
 
 
 func load_save(file: StringName) -> void:
-	_saves[file] = get_default_save(file)
+	# A copy, so the stored defaults stay untouched and can be used to check what is loaded.
+	var defaults := get_default_save(file)
+	_saves[file] = defaults.duplicate(true)
 
 	var path := get_saves_path(file)
-	if not FileAccess.file_exists(path):
+	if not FileAccess.file_exists(path) and not FileAccess.file_exists(path + ".bak"):
 		save_loaded.emit(file)
 		save(file)
 		return
 
-	var raw_saves := FileAccess.get_file_as_string(path)
-	var json := JSON.new()
-	var parse_error := json.parse(raw_saves)
+	var data: Variant = _read_save(path)
+	if data == null and FileAccess.file_exists(path + ".bak"):
+		# The save was cut short (the game was killed while writing it): go back to the last good one.
+		push_warning("Saves '%s' could not be read; restoring the previous copy." % file)
+		data = _read_save(path + ".bak")
+		if FileAccess.file_exists(path):
+			DirAccess.rename_absolute(ProjectSettings.globalize_path(path), ProjectSettings.globalize_path(path + ".broken"))
 
-	if parse_error != OK:
-		printerr("Failed to parse saves '%s' with error code %s!" % [
-			file,
-			parse_error,
-		])
+	if data == null:
+		# Nothing readable: carry on with the defaults instead of leaving listeners waiting.
+		save_loaded.emit(file)
 		return
 
-	if json.data is not Dictionary or json.data == null:
-		push_warning("Cannot load saves of a type other than Dictionary (or one that is null).")
-		return
-
-	var saves: Dictionary = json.data as Dictionary
+	var saves: Dictionary = data as Dictionary
 	for key: Variant in saves.keys():
+		# A value of the wrong kind (a hand-edited or damaged file) would crash whoever reads it: keep the default.
+		if defaults.has(key) and defaults[key] != null and not _same_kind(defaults[key], saves[key]):
+			push_warning("Save value '%s' in '%s' has the wrong type; using the default." % [key, file])
+			continue
 		set_save_value(file, key, saves[key], false)
 
 	save(file)
 	save_loaded.emit(file)
+
+
+func _read_save(path: String) -> Variant:
+	if not FileAccess.file_exists(path):
+		return null
+	var json := JSON.new()
+	if json.parse(FileAccess.get_file_as_string(path)) != OK:
+		printerr("Failed to parse saves at '%s' (line %d: %s)." % [path, json.get_error_line(), json.get_error_message()])
+		return null
+	if json.data is not Dictionary:
+		push_warning("Cannot load saves of a type other than Dictionary (or one that is null).")
+		return null
+	return json.data
+
+
+func _same_kind(a: Variant, b: Variant) -> bool:
+	var numbers: Array[int] = [TYPE_INT, TYPE_FLOAT]
+	return typeof(a) == typeof(b) or (typeof(a) in numbers and typeof(b) in numbers)
 
 
 func set_save_value(file: StringName, key: Variant, value: Variant, save_: bool = true) -> void:
@@ -77,15 +99,28 @@ func get_save_value(file: StringName, key: Variant, default: Variant = null) -> 
 func save(file: StringName) -> void:
 	var path := get_saves_path(file)
 	var saves := get_save(file)
-	var file_access := FileAccess.open(path, FileAccess.WRITE)
-	file_access.resize(0)
+	# Written to a side file and then swapped in, keeping the previous save as ".bak":
+	# if the game is killed halfway (phones do that), there is always one whole file to load.
+	var file_access := FileAccess.open(path + ".tmp", FileAccess.WRITE)
+	if file_access == null:
+		printerr("saves at path '%s' failed to open with error code %s!" % [path, FileAccess.get_open_error()])
+		return
 
 	var saved := file_access.store_string(JSON.stringify(saves, "    "))
+	var error := file_access.get_error()
+	file_access.close()
 	if not saved:
 		printerr("saves at path '%s' failed to save with error code %s!" % [
 			path,
-			file_access.get_error(),
+			error,
 		])
+		return
+
+	var real := ProjectSettings.globalize_path(path)
+	if FileAccess.file_exists(path):
+		DirAccess.rename_absolute(real, real + ".bak")
+	if DirAccess.rename_absolute(real + ".tmp", real) != OK:
+		printerr("saves at path '%s' could not be put in place!" % path)
 		return
 
 	save_saved.emit(file)
@@ -109,7 +144,7 @@ func get_default_save(file: StringName) -> Dictionary:
 func _get_core_defaults() -> Dictionary:
 	var core_defaults := {
 		"volume": {
-			"Master": 0.1,
+			"Master": 0.8,
 			"Music": 1.0,
 			"SFX": 1.0,
 		},
@@ -151,7 +186,7 @@ func _get_core_defaults() -> Dictionary:
 		"performance_mode": false,
 		"pause_when_unfocused": true,
 		"max_fps": 0.0,
-		"vsync_enabled": false,
+		"vsync_enabled": true,
 		"scale_with_dpi": true,
 
 		"overlay_visible": false,

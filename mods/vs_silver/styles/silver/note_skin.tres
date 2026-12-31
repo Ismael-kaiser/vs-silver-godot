@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="NoteSkin" format=3]
+
+[ext_resource type="SpriteFrames" path="res://mods/vs_silver/styles/silver/notes.res" id="1_2mnkg"]
+[ext_resource type="SpriteFrames" path="res://mods/vs_silver/styles/silver/receptors.res" id="2_2ir7j"]
+[ext_resource type="Script" path="res://engine/gameplay/notes/note_skin.gd" id="3_m1kq4"]
+[ext_resource type="SpriteFrames" path="res://mods/vs_silver/styles/silver/splashes.res" id="4_0afg0"]
+
+[resource]
+script = ExtResource("3_m1kq4")
+receptor_frames = ExtResource("2_2ir7j")
+note_frames = ExtResource("1_2mnkg")
+sustain_alpha = 1.0
+sustain_size = 73.0
+sustain_tail_size = 73.0
+splash_frames = ExtResource("4_0afg0")
+splash_scale = Vector2(0.8, 0.8)

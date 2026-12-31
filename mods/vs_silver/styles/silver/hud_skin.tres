@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="HUDSkin" format=3]
+
+[ext_resource type="Texture2D" path="res://mods/vs_silver/styles/silver/ratings/bad.png" id="1_dynje"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/styles/silver/combo.png" id="2_5jbjf"]
+[ext_resource type="AudioStream" path="res://mods/vs_silver/styles/silver/countdown/intro3.ogg" id="3_7wn7a"]
+[ext_resource type="AudioStream" path="res://mods/vs_silver/styles/silver/countdown/intro2.ogg" id="4_g5m8w"]
+[ext_resource type="AudioStream" path="res://mods/vs_silver/styles/silver/countdown/intro1.ogg" id="5_sxhw2"]
+[ext_resource type="AudioStream" path="res://mods/vs_silver/styles/silver/countdown/introGo.ogg" id="6_08sjr"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/styles/silver/countdown/ready.png" id="7_3j8qs"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/styles/silver/countdown/set.png" id="8_v7m07"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/styles/silver/countdown/go.png" id="9_nkxva"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/styles/silver/ratings/good.png" id="10_d1bvi"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/styles/silver/ratings/sick.png" id="11_fttbl"]
+[ext_resource type="PackedScene" path="res://mods/vs_silver/menus/pausa.tscn" id="12_vko5m"]
+[ext_resource type="AudioStream" path="res://mods/vs_silver/menus/musica/pausa.ogg" id="13_a3f0q"]
+[ext_resource type="Script" path="res://engine/gameplay/huds/hud_skin.gd" id="14_0thgu"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/styles/silver/ratings/shit.png" id="15_77fru"]
+
+[resource]
+script = ExtResource("14_0thgu")
+marvelous = ExtResource("11_fttbl")
+sick = ExtResource("11_fttbl")
+good = ExtResource("10_d1bvi")
+bad = ExtResource("1_dynje")
+shit = ExtResource("15_77fru")
+rating_scale = Vector2(0.65, 0.65)
+combo_atlas = ExtResource("2_5jbjf")
+combo_scale = Vector2(0.45, 0.45)
+countdown_textures = Array[Texture2D]([null, ExtResource("7_3j8qs"), ExtResource("8_v7m07"), ExtResource("9_nkxva")])
+countdown_sounds = Array[AudioStream]([ExtResource("3_7wn7a"), ExtResource("4_g5m8w"), ExtResource("5_sxhw2"), ExtResource("6_08sjr")])
+countdown_scale = Vector2(1, 1)
+pause_menu = ExtResource("12_vko5m")
+pause_music = ExtResource("13_a3f0q")

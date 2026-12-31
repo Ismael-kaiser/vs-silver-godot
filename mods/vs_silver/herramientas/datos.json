@@ -1,0 +1,1367 @@
+{
+ "characters": [
+  {
+   "id": "silver",
+   "scale": 0.79953,
+   "flip_x": false,
+   "sing_steps": 4.4,
+   "start": "idle",
+   "color": "1fc3c9",
+   "is_player": false,
+   "is_gf": false,
+   "anims": [
+    {
+     "name": "idle",
+     "prefix": "Idle Silver",
+     "offset": [
+      12.507,
+      0.0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_up",
+     "prefix": "Up Silver",
+     "offset": [
+      25.015,
+      12.507
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_right",
+     "prefix": "Right Silver",
+     "offset": [
+      -62.537,
+      -25.015
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_down",
+     "prefix": "Down Silver",
+     "offset": [
+      -12.507,
+      -60.035
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_left",
+     "prefix": "Left Silver",
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    }
+   ]
+  },
+  {
+   "id": "silver_beta",
+   "scale": 1.0,
+   "flip_x": false,
+   "sing_steps": 4.4,
+   "start": "idle",
+   "color": "1fc3c9",
+   "is_player": false,
+   "is_gf": false,
+   "anims": [
+    {
+     "name": "idle",
+     "prefix": "Idle Silver",
+     "offset": [
+      -4.0,
+      0.0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_left",
+     "prefix": "Left Silver",
+     "offset": [
+      -4.0,
+      1.0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_down",
+     "prefix": "Down Silver",
+     "offset": [
+      -20.0,
+      -56.0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_up",
+     "prefix": "Up Silver",
+     "offset": [
+      23.0,
+      15.0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_right",
+     "prefix": "Right Silver",
+     "offset": [
+      -7.0,
+      -20.0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    }
+   ]
+  },
+  {
+   "id": "silver_beta_night",
+   "scale": 1.29787,
+   "flip_x": false,
+   "sing_steps": 4.4,
+   "start": "idle",
+   "color": "1fc3c9",
+   "is_player": false,
+   "is_gf": false,
+   "anims": [
+    {
+     "name": "idle",
+     "prefix": "Idle Silver",
+     "offset": [
+      -3.082,
+      0.0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_left",
+     "prefix": "Left Silver",
+     "offset": [
+      -3.082,
+      0.77
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_down",
+     "prefix": "Down Silver",
+     "offset": [
+      -15.41,
+      -43.148
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_up",
+     "prefix": "Up Silver",
+     "offset": [
+      17.721,
+      11.557
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_right",
+     "prefix": "Right Silver",
+     "offset": [
+      -5.393,
+      -15.41
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    }
+   ]
+  },
+  {
+   "id": "silver_beta_sun",
+   "scale": 0.81797,
+   "flip_x": false,
+   "sing_steps": 4.4,
+   "start": "idle",
+   "color": "1fc3c9",
+   "is_player": false,
+   "is_gf": false,
+   "anims": [
+    {
+     "name": "idle",
+     "prefix": "Idle Silver",
+     "offset": [
+      -2.445,
+      0.0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_left",
+     "prefix": "Left Silver",
+     "offset": [
+      47.679,
+      1.223
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_down",
+     "prefix": "Down Silver",
+     "offset": [
+      41.566,
+      -53.792
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_up",
+     "prefix": "Up Silver",
+     "offset": [
+      18.338,
+      9.78
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_right",
+     "prefix": "Right Silver",
+     "offset": [
+      -13.448,
+      -24.451
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    }
+   ]
+  },
+  {
+   "id": "silver_bf",
+   "scale": 1.23404,
+   "flip_x": true,
+   "sing_steps": 4.4,
+   "start": "idle",
+   "color": "31b0d1",
+   "is_player": true,
+   "is_gf": false,
+   "anims": [
+    {
+     "name": "idle",
+     "prefix": "idle ",
+     "offset": [
+      0.0,
+      0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_left",
+     "prefix": "singLEFT ",
+     "offset": [
+      18.0,
+      0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_down",
+     "prefix": "singDOWN ",
+     "offset": [
+      2.0,
+      -27
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_up",
+     "prefix": "singUP ",
+     "offset": [
+      -33.0,
+      14
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_right",
+     "prefix": "singRIGHT ",
+     "offset": [
+      -36.0,
+      -1
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_left_miss",
+     "prefix": "singLEFTmiss ",
+     "offset": [
+      16.0,
+      22
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_down_miss",
+     "prefix": "singDOWNmiss ",
+     "offset": [
+      2.0,
+      9
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_up_miss",
+     "prefix": "singUPmiss ",
+     "offset": [
+      -29.0,
+      37
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_right_miss",
+     "prefix": "singRIGHTmiss ",
+     "offset": [
+      -31.0,
+      31
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "hey",
+     "prefix": "hey ",
+     "offset": [
+      -8.0,
+      2
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "hurt",
+     "prefix": "hurt ",
+     "offset": [
+      33.0,
+      -6
+     ],
+     "fps": 32,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "scared",
+     "prefix": "scared ",
+     "offset": [
+      -37.0,
+      1
+     ],
+     "fps": 24,
+     "loop": true,
+     "indices": []
+    },
+    {
+     "name": "idle_nervioso",
+     "prefix": "scared ",
+     "offset": [
+      -37.0,
+      1
+     ],
+     "fps": 24,
+     "loop": true,
+     "indices": []
+    },
+    {
+     "name": "cheer",
+     "prefix": "hey ",
+     "offset": [
+      -8.0,
+      2
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "first_death",
+     "prefix": "hurt ",
+     "offset": [
+      33.0,
+      -6
+     ],
+     "fps": 32,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "death_loop",
+     "prefix": "scared ",
+     "offset": [
+      -37.0,
+      1
+     ],
+     "fps": 24,
+     "loop": true,
+     "indices": []
+    },
+    {
+     "name": "death_confirm",
+     "prefix": "hey ",
+     "offset": [
+      -8.0,
+      2
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_left_alt",
+     "prefix": "singLEFT-alt ",
+     "offset": [
+      33.0,
+      -14
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_down_alt",
+     "prefix": "singDOWN-alt ",
+     "offset": [
+      15.0,
+      -53
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_up_alt",
+     "prefix": "singUP-alt ",
+     "offset": [
+      -41.0,
+      32
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_right_alt",
+     "prefix": "singRIGHT-alt ",
+     "offset": [
+      -32.0,
+      -8
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "idle_alt",
+     "prefix": "idle-alt ",
+     "offset": [
+      1.0,
+      1
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_left_beat",
+     "prefix": "singLEFT-beat ",
+     "offset": [
+      34.0,
+      -14
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_down_beat",
+     "prefix": "singDOWN-beat ",
+     "offset": [
+      -27.0,
+      -27
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_up_beat",
+     "prefix": "singUP-beat ",
+     "offset": [
+      -34.0,
+      19
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_right_beat",
+     "prefix": "singRIGHT-beat ",
+     "offset": [
+      -29.0,
+      -8
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "dodge_left",
+     "prefix": "dodgeLEFT ",
+     "offset": [
+      -7.0,
+      -12
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "dodge_down",
+     "prefix": "dodgeDOWN ",
+     "offset": [
+      20.0,
+      -51
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "dodge_up",
+     "prefix": "dodgeUP ",
+     "offset": [
+      -43.0,
+      56
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "dodge_right",
+     "prefix": "dodgeRIGHT ",
+     "offset": [
+      -29.0,
+      -6
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "intro",
+     "prefix": "intro ",
+     "offset": [
+      14.0,
+      4
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "idle_chill",
+     "prefix": "idle-chill ",
+     "offset": [
+      -36.0,
+      2
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "victory",
+     "prefix": "victory ",
+     "offset": [
+      11.0,
+      54
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "yeah",
+     "prefix": "yeah ",
+     "offset": [
+      94.0,
+      41
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_left_alt_miss",
+     "prefix": "singLEFTmiss ",
+     "offset": [
+      16.0,
+      22
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_left_beat_miss",
+     "prefix": "singLEFTmiss ",
+     "offset": [
+      16.0,
+      22
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_down_alt_miss",
+     "prefix": "singDOWNmiss ",
+     "offset": [
+      2.0,
+      9
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_down_beat_miss",
+     "prefix": "singDOWNmiss ",
+     "offset": [
+      2.0,
+      9
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_up_alt_miss",
+     "prefix": "singUPmiss ",
+     "offset": [
+      -29.0,
+      37
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_up_beat_miss",
+     "prefix": "singUPmiss ",
+     "offset": [
+      -29.0,
+      37
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_right_alt_miss",
+     "prefix": "singRIGHTmiss ",
+     "offset": [
+      -31.0,
+      31
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_right_beat_miss",
+     "prefix": "singRIGHTmiss ",
+     "offset": [
+      -31.0,
+      31
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    }
+   ]
+  },
+  {
+   "id": "silver_gf",
+   "scale": 1.6,
+   "flip_x": false,
+   "sing_steps": 4.4,
+   "start": "dance_right",
+   "color": "a5004d",
+   "is_player": false,
+   "is_gf": true,
+   "anims": [
+    {
+     "name": "cheer",
+     "prefix": "cheer ",
+     "offset": [
+      0.0,
+      -1
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_left",
+     "prefix": "left ",
+     "offset": [
+      -36.0,
+      -4
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_down",
+     "prefix": "down ",
+     "offset": [
+      -36.0,
+      -9
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_up",
+     "prefix": "up ",
+     "offset": [
+      -35.0,
+      0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sing_right",
+     "prefix": "right ",
+     "offset": [
+      -35.0,
+      -6
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "sad",
+     "prefix": "sad ",
+     "offset": [
+      -36.0,
+      -4
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "dance_left",
+     "prefix": "dance ",
+     "offset": [
+      0.0,
+      0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "name": "dance_right",
+     "prefix": "dance ",
+     "offset": [
+      0.0,
+      0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "name": "hair_blow",
+     "prefix": "hairblow ",
+     "offset": [
+      -33.0,
+      -7
+     ],
+     "fps": 24,
+     "loop": true,
+     "indices": []
+    },
+    {
+     "name": "hair_fall",
+     "prefix": "hairfall ",
+     "offset": [
+      -35.0,
+      4
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "scared",
+     "prefix": "fear ",
+     "offset": [
+      -36.0,
+      -5
+     ],
+     "fps": 20,
+     "loop": true,
+     "indices": []
+    },
+    {
+     "name": "combo50",
+     "prefix": "cheer ",
+     "offset": [
+      0.0,
+      -1
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "drop70",
+     "prefix": "sad ",
+     "offset": [
+      -36.0,
+      -4
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": []
+    },
+    {
+     "name": "dance_left_happy",
+     "prefix": "happy ",
+     "offset": [
+      0.0,
+      0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "name": "dance_right_happy",
+     "prefix": "happy ",
+     "offset": [
+      0.0,
+      0
+     ],
+     "fps": 24,
+     "loop": false,
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "id": "silver_nightfall",
+   "zoom": 0.42,
+   "characters": {
+    "bf": {
+     "zIndex": 300,
+     "position": [
+      971.38,
+      945.59
+     ],
+     "scroll": [
+      1,
+      1
+     ],
+     "cameraOffsets": [
+      -26.38,
+      -197.73
+     ]
+    },
+    "dad": {
+     "zIndex": 200,
+     "position": [
+      -27.99,
+      933.14
+     ],
+     "scroll": [
+      1,
+      1
+     ],
+     "cameraOffsets": [
+      -22.01,
+      -86.89
+     ]
+    },
+    "gf": {
+     "zIndex": 100,
+     "position": [
+      491.87,
+      848.01
+     ],
+     "scroll": [
+      1,
+      1
+     ],
+     "cameraOffsets": [
+      0,
+      0
+     ]
+    }
+   },
+   "props": [
+    {
+     "name": "cielo",
+     "position": [
+      -1650.0,
+      -850.0
+     ],
+     "z": 5,
+     "scroll": [
+      0.75,
+      0.75
+     ],
+     "scale": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "name": "nubes",
+     "position": [
+      -1700.0,
+      -509.86
+     ],
+     "z": 10,
+     "scroll": [
+      0.85,
+      0.85
+     ],
+     "scale": [
+      1.18,
+      1.18
+     ]
+    },
+    {
+     "name": "mar",
+     "position": [
+      -1800.0,
+      -120.0
+     ],
+     "z": 15,
+     "scroll": [
+      0.9,
+      0.9
+     ],
+     "scale": [
+      1.16,
+      1.16
+     ]
+    },
+    {
+     "name": "edificios",
+     "position": [
+      -1703.0,
+      -606.9
+     ],
+     "z": 20,
+     "scroll": [
+      0.95,
+      0.95
+     ],
+     "scale": [
+      1.1,
+      1.1
+     ]
+    },
+    {
+     "name": "arena",
+     "position": [
+      -1760.0,
+      586.84
+     ],
+     "z": 25,
+     "scroll": [
+      0.97,
+      0.97
+     ],
+     "scale": [
+      1.16,
+      1.16
+     ]
+    },
+    {
+     "name": "madera",
+     "position": [
+      -1760.0,
+      380.96
+     ],
+     "z": 30,
+     "scroll": [
+      0.97,
+      0.97
+     ],
+     "scale": [
+      1.12,
+      1.12
+     ]
+    }
+   ]
+  },
+  {
+   "id": "silver_sunset",
+   "zoom": 0.42,
+   "characters": {
+    "bf": {
+     "zIndex": 300,
+     "position": [
+      971.38,
+      945.59
+     ],
+     "scroll": [
+      1,
+      1
+     ],
+     "cameraOffsets": [
+      -26.38,
+      -197.73
+     ]
+    },
+    "dad": {
+     "zIndex": 200,
+     "position": [
+      -27.99,
+      933.14
+     ],
+     "scroll": [
+      1,
+      1
+     ],
+     "cameraOffsets": [
+      -22.01,
+      -86.89
+     ]
+    },
+    "gf": {
+     "zIndex": 100,
+     "position": [
+      491.87,
+      848.01
+     ],
+     "scroll": [
+      1,
+      1
+     ],
+     "cameraOffsets": [
+      0,
+      0
+     ]
+    }
+   },
+   "props": [
+    {
+     "name": "cielo",
+     "position": [
+      -1650.0,
+      -850.0
+     ],
+     "z": 5,
+     "scroll": [
+      0.75,
+      0.75
+     ],
+     "scale": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "name": "nubes",
+     "position": [
+      -1700.0,
+      -509.86
+     ],
+     "z": 10,
+     "scroll": [
+      0.85,
+      0.85
+     ],
+     "scale": [
+      1.18,
+      1.18
+     ]
+    },
+    {
+     "name": "mar",
+     "position": [
+      -1800.0,
+      71.4
+     ],
+     "z": 15,
+     "scroll": [
+      0.9,
+      0.9
+     ],
+     "scale": [
+      1.16,
+      1.16
+     ]
+    },
+    {
+     "name": "edificios",
+     "position": [
+      -1703.0,
+      -606.9
+     ],
+     "z": 20,
+     "scroll": [
+      0.95,
+      0.95
+     ],
+     "scale": [
+      1.1,
+      1.1
+     ]
+    },
+    {
+     "name": "arena",
+     "position": [
+      -1760.0,
+      586.84
+     ],
+     "z": 25,
+     "scroll": [
+      0.97,
+      0.97
+     ],
+     "scale": [
+      1.16,
+      1.16
+     ]
+    },
+    {
+     "name": "madera",
+     "position": [
+      -1760.0,
+      380.96
+     ],
+     "z": 30,
+     "scroll": [
+      0.97,
+      0.97
+     ],
+     "scale": [
+      1.12,
+      1.12
+     ]
+    }
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "id": "absolution",
+   "name": "Absolution",
+   "difficulties": [
+    "easy",
+    "normal",
+    "hard"
+   ],
+   "stage": "silver_sunset",
+   "player": "silver_bf",
+   "opponent": "silver",
+   "spectator": "silver_gf"
+  },
+  {
+   "id": "chaotic_zone",
+   "name": "Chaotic Zone",
+   "difficulties": [
+    "easy",
+    "normal",
+    "hard"
+   ],
+   "stage": "silver_sunset",
+   "player": "silver_bf",
+   "opponent": "silver",
+   "spectator": "silver_gf"
+  },
+  {
+   "id": "endless_encore_remix",
+   "name": "Endless Encore Remix",
+   "difficulties": [
+    "easy",
+    "normal",
+    "hard"
+   ],
+   "stage": "silver_nightfall",
+   "player": "silver_bf",
+   "opponent": "silver",
+   "spectator": "silver_gf"
+  },
+  {
+   "id": "spatial_power",
+   "name": "Spatial Power",
+   "difficulties": [
+    "easy",
+    "normal",
+    "hard"
+   ],
+   "stage": "silver_nightfall",
+   "player": "silver_bf",
+   "opponent": "silver",
+   "spectator": "silver_gf"
+  },
+  {
+   "id": "sunset",
+   "name": "Sunset",
+   "difficulties": [
+    "easy",
+    "normal",
+    "hard"
+   ],
+   "stage": "silver_sunset",
+   "player": "silver_bf",
+   "opponent": "silver",
+   "spectator": "silver_gf"
+  },
+  {
+   "id": "timeless_duel",
+   "name": "Timeless Duel",
+   "difficulties": [
+    "easy",
+    "normal",
+    "hard"
+   ],
+   "stage": "silver_sunset",
+   "player": "silver_bf",
+   "opponent": "silver",
+   "spectator": "silver_gf"
+  }
+ ]
+}

@@ -54,6 +54,9 @@ signal hud_setup
 signal ready_post
 signal song_start
 signal song_finished
+
+## VS Silver: if set, the next song of a playlist is opened through this (e.g. a loading screen).
+static var next_song_loader: Callable
 signal back_to_menus
 signal scroll_speed_changed(value: float)
 signal botplay_changed(botplay: bool)
@@ -66,8 +69,10 @@ func _init() -> void:
 
 func _ready() -> void:
 	randomize()
+	Pipes.attach_game(self)
 
-	Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
+	if not Engine.is_embedded_in_editor():
+		Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
 	Input.use_accumulated_input = false
 
 	MenuSounds.music.stop()
@@ -102,6 +107,8 @@ func _ready() -> void:
 	if &"opponent" in strumlines:
 		if opponent and not opponent.strumline:
 			opponent.strumline = strumlines[&"opponent"]
+
+	Pipes.attach_notes(self)
 
 	hud_setup.emit()
 
@@ -189,10 +196,15 @@ func finish_song(force: bool = false, sound: bool = true) -> void:
 		load_settings[&"song_name"] = next_song[&"name"]
 		load_settings[&"song_difficulty"] = next_song[&"difficulty"].to_lower()
 
-		SceneManager.swap_to_file(SongLoader.get_scene_path(
+		var next_path: String = SongLoader.get_scene_path(
 			load_settings[&"song_name"],
 			load_settings[&"songs_folder"],
-		))
+		)
+		# VS Silver: a mod can route the next song of a playlist through its own loading screen.
+		if next_song_loader.is_valid():
+			next_song_loader.call(next_path)
+		else:
+			SceneManager.swap_to_file(next_path)
 	else:
 		if sound:
 			MenuSounds.cancel.play()

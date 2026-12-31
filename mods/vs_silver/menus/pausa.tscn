@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dxncl8m3jl7sm"]
+
+[ext_resource type="Script" uid="uid://cx7orvdq22y82" path="res://mods/vs_silver/menus/pausa.gd" id="1"]
+
+[node name="Pausa" type="CanvasLayer" unique_id=271826294]
+script = ExtResource("1")

@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://engine/menus/freeplay_menu.tscn" id="1"]
+[ext_resource type="Script" path="res://mods/vs_silver/menus/freeplay.gd" id="2"]
+
+[node name="FreeplayMenu" instance=ExtResource("1")]
+script = ExtResource("2")
+songs_folder = "res://mods/vs_silver/songs"
+songs = Array[StringName]([&"sunset", &"chaotic_zone", &"spatial_power", &"timeless_duel", &"absolution", &"endless_encore_remix"])

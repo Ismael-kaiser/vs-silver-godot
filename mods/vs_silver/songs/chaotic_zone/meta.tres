@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SongMetadata" format=3]
+
+[ext_resource type="Resource" path="res://mods/vs_silver/characters/silver/icon.tres" id="1_1rtuf"]
+[ext_resource type="Script" path="res://engine/gameplay/songs/metadata.gd" id="2_bg0b0"]
+
+[resource]
+script = ExtResource("2_bg0b0")
+display_name = &"Chaotic Zone"
+icon = ExtResource("1_1rtuf")
+difficulties = PackedStringArray("easy", "normal", "hard")

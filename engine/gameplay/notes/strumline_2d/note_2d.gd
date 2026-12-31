@@ -21,9 +21,40 @@ var index: int = 0
 var data: NoteData
 
 
+## What the note looked like when it was first made, to put it back before it is used again.
+var _own: Array[Node] = []
+var _base_material: Material
+var _base_modulate := Color.WHITE
+
+
 func _ready() -> void:
+	_own.assign(get_children())
+	if animated_node is CanvasItem:
+		_base_material = animated_node.material
+	_base_modulate = modulate
 	play_animation(&"note")
 	update_hold()
+
+
+## Back to a clean state before the strumline reuses this note for another one: anything a script added or
+## changed on it (extra children, material, rotation, colour) is undone.
+func reset() -> void:
+	for child: Node in get_children():
+		if not (child in _own):
+			remove_child(child)
+			child.queue_free()
+	sustain_offset = 0.0
+	modulate = _base_modulate
+	rotation = 0.0
+	if animated_node is CanvasItem:
+		animated_node.visible = true
+		animated_node.material = _base_material
+		animated_node.modulate = Color.WHITE
+		if animated_node is Node2D:
+			animated_node.rotation = 0.0
+	hold_clip.visible = true
+	hold_clip.modulate.a = 1.0
+	hold_rect.position.y = 0.0
 
 
 func _process(_delta: float) -> void:

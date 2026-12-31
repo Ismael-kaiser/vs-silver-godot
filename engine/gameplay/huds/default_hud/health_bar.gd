@@ -38,7 +38,7 @@ func _ready() -> void:
 	if last_song_health != -1.0:
 		lerped_health = last_song_health
 
-	Game.instance.back_to_menus.connect(func() -> void:
+	Pipes.back_to_menus.connect(func() -> void:
 		tracking_song_health = false
 		last_song_health = -1.0
 	)

@@ -44,6 +44,10 @@ var notes_have_spawned: Array[bool] = []
 var _spawning_index := 0
 var _update_holds := false
 
+## Note pool: notes that left the screen wait here to be used again, instead of freeing each one and
+## instancing a new scene for the next (the most frequent allocation while a song plays).
+var _pool: Array[Note2D] = []
+
 
 func _ready() -> void:
 	var game := Game.instance
@@ -53,9 +57,7 @@ func _ready() -> void:
 
 	Conductor.rate_changed.connect(_on_conductor_rate_changed)
 
-	var rating_manager: RatingManager = get_tree().get_first_node_in_group(&"RatingManager")
-	if rating_manager:
-		rating_manager.applied_rating.connect(_on_applied_rating)
+	Pipes.rating_applied.connect(_on_applied_rating)
 
 	update_skin()
 
@@ -124,7 +126,10 @@ func spawn_notes() -> void:
 			continue
 
 		var receptor := receptors[note.direction]
-		var note_node: Note2D = default_note_scene.instantiate()
+		var reused := not _pool.is_empty()
+		var note_node: Note2D = _pool.pop_back() if reused else default_note_scene.instantiate()
+		if reused:
+			note_node.reset()
 		note_node.direction = receptor.direction
 		note_node.data = note
 		note_node.index = current_index
@@ -132,13 +137,22 @@ func spawn_notes() -> void:
 		if note.length <= 0.0:
 			note_node.hold_clip.hide()
 		else:
+			note_node.hold_clip.show()
 			note_node.hold_clip.size.y = get_note_hold_height(note_node, real_scroll_speed)
 			note_node.hold_clip.scale.y = -1.0 if downscroll else 1.0
 
 		note_node.apply_skin(skin)
 
 		receptor.notes.push_back(note_node)
-		notes_parent.add_child(note_node)
+		if reused:
+			# Same as a fresh note: drawn above the older ones, animation and hold pieces set again.
+			notes_parent.move_child(note_node, -1)
+			note_node.play_animation(&"note", true)
+			note_node.update_hold()
+			note_node.show()
+			note_node.set_process(true)
+		else:
+			notes_parent.add_child(note_node)
 		notes_have_spawned[current_index] = true
 		note_spawned.emit(note_node)
 
@@ -158,7 +172,7 @@ func update_notes(receptor: Receptor2D) -> void:
 			continue
 
 		if note_node.index < parent_index:
-			note_node.queue_free()
+			_release(note_node)
 			notes_to_remove.push_back(note_node)
 			continue
 
@@ -174,7 +188,7 @@ func update_notes(receptor: Receptor2D) -> void:
 			note_node.data.state == NoteData.NoteState.HIT or
 			note_node.data.state == NoteData.NoteState.MISSED
 		):
-			note_node.queue_free()
+			_release(note_node)
 			notes_to_remove.push_back(note_node)
 			continue
 		elif note_node.data.state == NoteData.NoteState.HELD:
@@ -194,6 +208,17 @@ func update_notes(receptor: Receptor2D) -> void:
 
 	for removed: Note2D in notes_to_remove:
 		notes.erase(removed)
+
+
+## Takes a note off the screen and keeps it for later. Only notes of the default scene are pooled.
+func _release(note_node: Note2D) -> void:
+	if note_node.scene_file_path != default_note_scene.resource_path or _pool.size() >= 96:
+		note_node.queue_free()
+		return
+	note_node.hide()
+	note_node.set_process(false)
+	note_node.data = null
+	_pool.push_back(note_node)
 
 
 func update_skin() -> void:
@@ -232,7 +257,7 @@ func _on_note_hit(note_data: NoteData) -> void:
 	# time-wise, so if that was ever changed then this would need to be adjusted
 	var note_node: Note2D = receptor.notes[0]
 	if note_data.length <= 0.0:
-		note_node.queue_free()
+		_release(note_node)
 		receptor.notes.remove_at(0)
 		return
 

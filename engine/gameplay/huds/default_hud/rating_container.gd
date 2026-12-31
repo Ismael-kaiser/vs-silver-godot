@@ -37,7 +37,7 @@ func _enter_tree() -> void:
 
 func _ready() -> void:
 	rating_manager = get_tree().get_first_node_in_group(&"RatingManager")
-	rating_manager.applied_rating.connect(_on_applied_rating)
+	Pipes.rating_applied.connect(_on_applied_rating)
 
 	if not override_ms_label_visible:
 		ms_label.visible = SaveData.get_save_value(&"core", "ms_label_show")

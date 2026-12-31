@@ -1,0 +1,314 @@
+[gd_scene format=3 uid="uid://qwbpv446rcnx"]
+
+[ext_resource type="Shader" uid="uid://ck8exm17lhafa" path="res://mods/vs_silver/shaders/auroras.gdshader" id="1_c7ry1"]
+[ext_resource type="Shader" uid="uid://cwj3t8pxhyw4c" path="res://mods/vs_silver/shaders/cielo_welcome.gdshader" id="2_gg6il"]
+[ext_resource type="Shader" uid="uid://cjxp27glro578" path="res://mods/vs_silver/shaders/piso_welcome.gdshader" id="3_albyl"]
+[ext_resource type="Shader" uid="uid://c70x28ux025x5" path="res://mods/vs_silver/shaders/logo_welcome.gdshader" id="4_70i52"]
+[ext_resource type="Texture2D" uid="uid://bywxckitvmx8p" path="res://mods/vs_silver/menus/titulo/logo_alta.png" id="5_pk210"]
+[ext_resource type="Shader" uid="uid://20v7sm3k5fqe" path="res://mods/vs_silver/shaders/gf_welcome.gdshader" id="7_w0tyq"]
+[ext_resource type="Texture2D" uid="uid://ddjofawd1i5x6" path="res://mods/vs_silver/menus/titulo/gf_alta.png" id="8_drg6c"]
+[ext_resource type="Script" uid="uid://drwx7y3tttcfs" path="res://mods/vs_silver/menus/bienvenida.gd" id="guion"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vx6ov"]
+shader = ExtResource("1_c7ry1")
+shader_parameter/u_tiempo = 0.0
+shader_parameter/u_pulso = 0.0
+shader_parameter/u_brillo = 1.0
+shader_parameter/u_pasos = 80
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1t6an"]
+render_priority = -10
+shader = ExtResource("2_gg6il")
+shader_parameter/u_tiempo = 0.0
+shader_parameter/u_noche = 0.09
+
+[sub_resource type="SphereMesh" id="SphereMesh_xw45j"]
+radius = 120.0
+height = 240.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ql5yi"]
+render_priority = -1
+shader = ExtResource("3_albyl")
+shader_parameter/u_pulso = 0.0
+shader_parameter/u_tiempo = 0.0
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ypmmj"]
+size = Vector2(160, 90)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xeq2e"]
+render_priority = 0
+shader = ExtResource("4_70i52")
+shader_parameter/u_logo = ExtResource("5_pk210")
+shader_parameter/u_capa = 0.9166666666666666
+shader_parameter/u_tiempo = 0.0
+shader_parameter/u_pulso = 0.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_w1va7"]
+size = Vector2(4.55, 3.5724137)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_06unf"]
+render_priority = 0
+shader = ExtResource("4_70i52")
+shader_parameter/u_logo = ExtResource("5_pk210")
+shader_parameter/u_capa = 0.8333333333333334
+shader_parameter/u_tiempo = 0.0
+shader_parameter/u_pulso = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_h3b04"]
+render_priority = 0
+shader = ExtResource("4_70i52")
+shader_parameter/u_logo = ExtResource("5_pk210")
+shader_parameter/u_capa = 0.75
+shader_parameter/u_tiempo = 0.0
+shader_parameter/u_pulso = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0ekll"]
+render_priority = 0
+shader = ExtResource("4_70i52")
+shader_parameter/u_logo = ExtResource("5_pk210")
+shader_parameter/u_capa = 0.6666666666666666
+shader_parameter/u_tiempo = 0.0
+shader_parameter/u_pulso = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_kthy0"]
+render_priority = 0
+shader = ExtResource("4_70i52")
+shader_parameter/u_logo = ExtResource("5_pk210")
+shader_parameter/u_capa = 0.5833333333333334
+shader_parameter/u_tiempo = 0.0
+shader_parameter/u_pulso = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_28okk"]
+render_priority = 0
+shader = ExtResource("4_70i52")
+shader_parameter/u_logo = ExtResource("5_pk210")
+shader_parameter/u_capa = 0.5
+shader_parameter/u_tiempo = 0.0
+shader_parameter/u_pulso = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ccm6r"]
+render_priority = 0
+shader = ExtResource("4_70i52")
+shader_parameter/u_logo = ExtResource("5_pk210")
+shader_parameter/u_capa = 0.4166666666666667
+shader_parameter/u_tiempo = 0.0
+shader_parameter/u_pulso = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0btje"]
+render_priority = 0
+shader = ExtResource("4_70i52")
+shader_parameter/u_logo = ExtResource("5_pk210")
+shader_parameter/u_capa = 0.3333333333333333
+shader_parameter/u_tiempo = 0.0
+shader_parameter/u_pulso = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ugn2e"]
+render_priority = 0
+shader = ExtResource("4_70i52")
+shader_parameter/u_logo = ExtResource("5_pk210")
+shader_parameter/u_capa = 0.25
+shader_parameter/u_tiempo = 0.0
+shader_parameter/u_pulso = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hciq2"]
+render_priority = 0
+shader = ExtResource("4_70i52")
+shader_parameter/u_logo = ExtResource("5_pk210")
+shader_parameter/u_capa = 0.16666666666666666
+shader_parameter/u_tiempo = 0.0
+shader_parameter/u_pulso = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rpd62"]
+render_priority = 0
+shader = ExtResource("4_70i52")
+shader_parameter/u_logo = ExtResource("5_pk210")
+shader_parameter/u_capa = 0.08333333333333333
+shader_parameter/u_tiempo = 0.0
+shader_parameter/u_pulso = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_domyy"]
+render_priority = 1
+shader = ExtResource("4_70i52")
+shader_parameter/u_logo = ExtResource("5_pk210")
+shader_parameter/u_capa = 0.0
+shader_parameter/u_tiempo = 0.0
+shader_parameter/u_pulso = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pbx8x"]
+render_priority = 3
+shader = ExtResource("7_w0tyq")
+shader_parameter/u_hoja = ExtResource("8_drg6c")
+shader_parameter/u_lugar = Vector2(3, 3)
+shader_parameter/u_tam = Vector2(921, 712)
+shader_parameter/u_pulso = 0.0
+shader_parameter/u_mece = 0.0
+shader_parameter/u_brinca = 0.0
+shader_parameter/u_tiempo = 0.0
+shader_parameter/u_lampara = 0.4
+
+[sub_resource type="QuadMesh" id="QuadMesh_easeh"]
+size = Vector2(4.074649, 3.15)
+
+[sub_resource type="Gradient" id="Gradient_6jwsg"]
+offsets = PackedFloat32Array(0, 0.35, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0.35, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_3vaco"]
+gradient = SubResource("Gradient_6jwsg")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ltyfw"]
+transparency = 1
+blend_mode = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_texture = SubResource("GradientTexture2D_3vaco")
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_t0f5c"]
+material = SubResource("StandardMaterial3D_ltyfw")
+size = Vector2(0.05, 0.05)
+
+[sub_resource type="Gradient" id="Gradient_kpgpr"]
+offsets = PackedFloat32Array(0, 0.25, 0.75, 1)
+colors = PackedColorArray(0.4, 0.8, 1, 0, 0.55, 0.9, 1, 0.7, 0.6, 0.7, 1, 0.7, 0.7, 0.6, 1, 0)
+
+[sub_resource type="Environment" id="Environment_sm7tf"]
+background_mode = 1
+glow_enabled = true
+glow_intensity = 0.6
+glow_bloom = 0.04
+glow_hdr_threshold = 0.85
+
+[node name="Bienvenida" type="Node3D" unique_id=778872837]
+script = ExtResource("guion")
+
+[node name="Auroras" type="SubViewport" parent="." unique_id=634023326]
+disable_3d = true
+size = Vector2i(512, 256)
+render_target_update_mode = 4
+
+[node name="Hoja" type="ColorRect" parent="Auroras" unique_id=729576101]
+material = SubResource("ShaderMaterial_vx6ov")
+offset_right = 512.0
+offset_bottom = 256.0
+
+[node name="Camara" type="Camera3D" parent="." unique_id=1144811761]
+transform = Transform3D(1, 0, 0, 0, 0.99980545, -0.019729, 0, 0.019729, 0.99980545, 0, 1.45, 7.6)
+fov = 45.0
+far = 200.0
+
+[node name="Cielo" type="MeshInstance3D" parent="." unique_id=2100724785]
+material_override = SubResource("ShaderMaterial_1t6an")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_xw45j")
+
+[node name="Piso" type="MeshInstance3D" parent="." unique_id=195726760]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -35)
+material_override = SubResource("ShaderMaterial_ql5yi")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_ypmmj")
+
+[node name="Logo" type="Node3D" parent="." unique_id=1259301108]
+transform = Transform3D(0.9800666, 0, 0.19866933, 0, 1, 0, -0.19866933, 0, 0.9800666, -2.25, 2.3, 0.35)
+
+[node name="Capa11" type="MeshInstance3D" parent="Logo" unique_id=1575645447]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.308)
+material_override = SubResource("ShaderMaterial_xeq2e")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_w1va7")
+
+[node name="Capa10" type="MeshInstance3D" parent="Logo" unique_id=1210077752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.28)
+material_override = SubResource("ShaderMaterial_06unf")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_w1va7")
+
+[node name="Capa9" type="MeshInstance3D" parent="Logo" unique_id=1989394058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.252)
+material_override = SubResource("ShaderMaterial_h3b04")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_w1va7")
+
+[node name="Capa8" type="MeshInstance3D" parent="Logo" unique_id=15799332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.224)
+material_override = SubResource("ShaderMaterial_0ekll")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_w1va7")
+
+[node name="Capa7" type="MeshInstance3D" parent="Logo" unique_id=1154896577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.196)
+material_override = SubResource("ShaderMaterial_kthy0")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_w1va7")
+
+[node name="Capa6" type="MeshInstance3D" parent="Logo" unique_id=274118862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.168)
+material_override = SubResource("ShaderMaterial_28okk")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_w1va7")
+
+[node name="Capa5" type="MeshInstance3D" parent="Logo" unique_id=1021442468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.14)
+material_override = SubResource("ShaderMaterial_ccm6r")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_w1va7")
+
+[node name="Capa4" type="MeshInstance3D" parent="Logo" unique_id=1210723875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.112)
+material_override = SubResource("ShaderMaterial_0btje")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_w1va7")
+
+[node name="Capa3" type="MeshInstance3D" parent="Logo" unique_id=840586992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.084)
+material_override = SubResource("ShaderMaterial_ugn2e")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_w1va7")
+
+[node name="Capa2" type="MeshInstance3D" parent="Logo" unique_id=54666717]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.056)
+material_override = SubResource("ShaderMaterial_hciq2")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_w1va7")
+
+[node name="Capa1" type="MeshInstance3D" parent="Logo" unique_id=553896648]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.028)
+material_override = SubResource("ShaderMaterial_rpd62")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_w1va7")
+
+[node name="Capa0" type="MeshInstance3D" parent="Logo" unique_id=1524248008]
+material_override = SubResource("ShaderMaterial_domyy")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_w1va7")
+
+[node name="Girlfriend" type="MeshInstance3D" parent="." unique_id=614719803]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.62, 1.575, 0)
+material_override = SubResource("ShaderMaterial_pbx8x")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_easeh")
+
+[node name="Motas" type="CPUParticles3D" parent="." unique_id=1955083969]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 0)
+amount = 60
+lifetime = 9.0
+preprocess = 9.0
+mesh = SubResource("QuadMesh_t0f5c")
+emission_shape = 3
+emission_box_extents = Vector3(7, 2.2, 4)
+direction = Vector3(0, 1, 0)
+gravity = Vector3(0, 0, 0)
+initial_velocity_min = 0.04
+initial_velocity_max = 0.18
+scale_amount_min = 0.4
+scale_amount_max = 1.2
+color_ramp = SubResource("Gradient_kpgpr")
+
+[node name="Luces" type="WorldEnvironment" parent="." unique_id=1394853841]
+environment = SubResource("Environment_sm7tf")

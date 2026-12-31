@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SongMetadata" format=3]
+
+[ext_resource type="Resource" path="res://mods/vs_silver/covers/personajes/neu/icono.tres" id="1_f5yjj"]
+[ext_resource type="Script" path="res://engine/gameplay/songs/metadata.gd" id="2_txbc6"]
+
+[resource]
+script = ExtResource("2_txbc6")
+display_name = &"Karmic"
+icon = ExtResource("1_f5yjj")
+difficulties = PackedStringArray("hard")

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="HealthIcon" format=3]
+
+[ext_resource type="Script" path="res://engine/gameplay/characters/health_icon.gd" id="1_x0qr3"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/characters/silver_gf/icon.png" id="2_mvqqn"]
+
+[resource]
+script = ExtResource("1_x0qr3")
+texture = ExtResource("2_mvqqn")
+color = Color(0.64705884, 0, 0.3019608, 1)

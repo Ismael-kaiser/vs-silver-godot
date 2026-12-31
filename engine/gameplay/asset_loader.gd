@@ -35,8 +35,7 @@ func _ready() -> void:
 		song_difficulty = Game.load_settings[&"song_difficulty"]
 		song_folder = Game.load_settings[&"songs_folder"]
 
-	if Game.instance:
-		Game.instance.chart_loaded.connect(load_note_types)
+	Pipes.chart_loaded.connect(load_note_types)
 
 
 func clear_assets() -> void:

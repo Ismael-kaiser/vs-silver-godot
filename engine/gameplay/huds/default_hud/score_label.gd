@@ -11,7 +11,7 @@ func _ready() -> void:
 	rating_manager = get_tree().get_first_node_in_group(&"RatingManager")
 
 	if rating_manager:
-		rating_manager.changed.connect(update_score_label)
+		Pipes.score_changed.connect(update_score_label)
 
 
 func _on_hud_setup() -> void:

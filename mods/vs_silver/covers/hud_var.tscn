@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://engine/gameplay/huds/default_hud/default_hud.tscn" id="1"]
+[ext_resource type="Script" path="res://mods/vs_silver/covers/hud_var.gd" id="2"]
+
+[node name="DefaultHUD" instance=ExtResource("1")]
+script = ExtResource("2")

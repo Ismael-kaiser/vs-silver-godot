@@ -50,6 +50,12 @@ static func load_vslice(song_folder: String, difficulty: StringName) -> Chart:
 	var chart_path := "%s/charts/chart.json" % song_folder
 	var data: Variant = load(chart_path).data
 
+	# Notes edited in the editor's chart panel: same format, kept apart from the original chart.
+	var edited_path := "%s/notas.json" % song_folder
+	if ResourceLoader.exists(edited_path, "JSON") and load(edited_path).data is Dictionary:
+		data = (data as Dictionary).duplicate()
+		data.merge(load(edited_path).data, true)
+
 	var difficulty_string := String(difficulty).to_lower()
 	if "scrollSpeed" in data:
 		if data["scrollSpeed"] is float:

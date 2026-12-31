@@ -134,17 +134,16 @@ func _initialize_variables() -> void:
 		conductor.step_hit.connect(_on_step_hit)
 		conductor.measure_hit.connect(_on_measure_hit)
 
+	# Everything a script hears comes through the engine's central channel (Pipes): the script does not
+	# need to know which node owns the notes, the events or the song.
 	if game:
-		game.ready_post.connect(_ready_post)
-		game.song_start.connect(_on_song_start)
-		game.song_finished.connect(_on_song_finished)
-		game.back_to_menus.connect(_on_back_to_menus)
-
-		for strumline_id: StringName in game.strumlines:
-			var strumline := game.strumlines[strumline_id]
-			strumline.note_prepare.connect(_on_note_prepare.bind(strumline_id))
-			strumline.note_hit.connect(_on_note_hit.bind(strumline_id))
-			strumline.note_missed.connect(_on_note_missed.bind(strumline_id))
+		Pipes.ready_post.connect(_ready_post)
+		Pipes.song_start.connect(_on_song_start)
+		Pipes.song_finished.connect(_on_song_finished)
+		Pipes.back_to_menus.connect(_on_back_to_menus)
+		Pipes.note_prepare.connect(_on_note_prepare)
+		Pipes.note_hit.connect(_on_note_hit)
+		Pipes.note_missed.connect(_on_note_missed)
 
 	if hud:
 		if "player_renderer" in hud and hud.player_renderer is Strumline2D:
@@ -154,9 +153,8 @@ func _initialize_variables() -> void:
 			hud.opponent_renderer.note_spawned.connect(_on_note_spawned.bind(&"opponent"))
 
 	event_manager = get_tree().get_first_node_in_group(&"EventManager")
-	if event_manager:
-		event_manager.event_hit.connect(_on_event_hit)
-		event_manager.event_prepare.connect(_on_event_prepare)
+	Pipes.event_hit.connect(_on_event_hit)
+	Pipes.event_prepare.connect(_on_event_prepare)
 
 	asset_loader = get_tree().get_first_node_in_group(&"AssetLoader")
 	rating_manager = get_tree().get_first_node_in_group(&"RatingManager")

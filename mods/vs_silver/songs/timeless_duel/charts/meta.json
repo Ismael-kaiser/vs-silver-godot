@@ -1,0 +1,107 @@
+{
+ "version": "2.2.4",
+ "songName": "Timeless Duel",
+ "artist": "Efen",
+ "charter": "Damon Nightmares, Chitogamess",
+ "offsets": {},
+ "playData": {
+  "songVariations": [],
+  "difficulties": [
+   "easy",
+   "normal",
+   "hard"
+  ],
+  "characters": {
+   "player": "silver-bf",
+   "girlfriend": "silver-gf",
+   "opponent": "silver",
+   "playerVocals": [
+    "silver-bf"
+   ],
+   "opponentVocals": []
+  },
+  "stage": "silver-sunset",
+  "noteStyle": "silver",
+  "ratings": {
+   "easy": 2,
+   "normal": 4,
+   "hard": 7
+  },
+  "album": "silver"
+ },
+ "generatedBy": "convertir.py",
+ "timeChanges": [
+  {
+   "t": 0.0,
+   "bpm": 130,
+   "n": 4,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 73846.154,
+   "bpm": 160,
+   "n": 4,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 81346.154,
+   "bpm": 161,
+   "n": 4,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 82836.837,
+   "bpm": 160,
+   "n": 4,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 118836.837,
+   "bpm": 161,
+   "n": 4,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 120327.52,
+   "bpm": 160,
+   "n": 4,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4,
+    4
+   ]
+  }
+ ]
+}

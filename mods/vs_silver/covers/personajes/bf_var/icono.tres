@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="HealthIcon" format=3]
+
+[ext_resource type="Script" path="res://engine/gameplay/characters/health_icon.gd" id="1_ngvql"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/covers/personajes/bf_var/icono.png" id="2_ufat8"]
+
+[resource]
+script = ExtResource("1_ngvql")
+texture = ExtResource("2_ufat8")

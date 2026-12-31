@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="note-splashes.png">
+  <SubTexture name="rombo0000" x="0" y="0" width="193" height="192" frameX="-29" frameY="-29" frameWidth="251" frameHeight="250"/>
+  <SubTexture name="rombo0001" x="255" y="0" width="251" height="250" frameX="0" frameY="0" frameWidth="251" frameHeight="250"/>
+  <SubTexture name="rombo0002" x="510" y="0" width="251" height="250" frameX="0" frameY="0" frameWidth="251" frameHeight="250"/>
+  <SubTexture name="rombo0003" x="765" y="0" width="251" height="250" frameX="0" frameY="0" frameWidth="251" frameHeight="250"/>
+  <SubTexture name="rombo0004" x="0" y="254" width="251" height="250" frameX="0" frameY="0" frameWidth="251" frameHeight="250"/>
+  <SubTexture name="rombo0005" x="255" y="254" width="251" height="250" frameX="0" frameY="0" frameWidth="251" frameHeight="250"/>
+  <SubTexture name="rombo0006" x="510" y="254" width="251" height="250" frameX="0" frameY="0" frameWidth="251" frameHeight="250"/>
+  <SubTexture name="rombo0007" x="765" y="254" width="251" height="250" frameX="0" frameY="0" frameWidth="251" frameHeight="250"/>
+</TextureAtlas>

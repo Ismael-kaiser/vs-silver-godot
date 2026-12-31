@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="NoteSkin" format=3]
+
+[ext_resource type="SpriteFrames" path="res://mods/vs_silver/covers/estilo/notes.res" id="1_7qdw7"]
+[ext_resource type="SpriteFrames" path="res://mods/vs_silver/covers/estilo/receptors.res" id="2_3251l"]
+[ext_resource type="Script" path="res://engine/gameplay/notes/note_skin.gd" id="3_ain5s"]
+[ext_resource type="SpriteFrames" path="res://mods/vs_silver/covers/estilo/splashes.res" id="4_injnm"]
+
+[resource]
+script = ExtResource("3_ain5s")
+receptor_frames = ExtResource("2_3251l")
+note_frames = ExtResource("1_7qdw7")
+sustain_alpha = 0.9
+sustain_size = 50.0
+sustain_tile_texture = true
+sustain_tail_size = 50.0
+splash_frames = ExtResource("4_injnm")

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="SongAssets" format=3]
+
+[ext_resource type="PackedScene" path="res://mods/vs_silver/hud/silver_hud.tscn" id="1_nvqag"]
+[ext_resource type="Resource" path="res://mods/vs_silver/styles/silver/hud_skin.tres" id="2_lse0v"]
+[ext_resource type="PackedScene" path="res://mods/vs_silver/characters/silver/silver.tscn" id="3_e7glt"]
+[ext_resource type="Resource" path="res://mods/vs_silver/styles/silver/note_skin.tres" id="4_wtl2q"]
+[ext_resource type="PackedScene" path="res://mods/vs_silver/characters/silver_bf/silver_bf.tscn" id="5_i8wat"]
+[ext_resource type="Script" path="res://engine/gameplay/songs/assets.gd" id="6_f2f04"]
+[ext_resource type="PackedScene" path="res://mods/vs_silver/scripts/silver.tscn" id="7_hy2yc"]
+[ext_resource type="PackedScene" path="res://mods/vs_silver/characters/silver_gf/silver_gf.tscn" id="8_qvave"]
+[ext_resource type="PackedScene" path="res://mods/vs_silver/stages/silver_sunset/stage.tscn" id="9_pcmre"]
+
+[resource]
+script = ExtResource("6_f2f04")
+player = ExtResource("5_i8wat")
+spectator = ExtResource("8_qvave")
+opponent = ExtResource("3_e7glt")
+stage = ExtResource("9_pcmre")
+hud = ExtResource("1_nvqag")
+hud_skin = ExtResource("2_lse0v")
+player_note_skin = ExtResource("4_wtl2q")
+opponent_note_skin = ExtResource("4_wtl2q")
+scripts = Array[PackedScene]([ExtResource("7_hy2yc")])

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="HUDSkin" format=3]
+
+[ext_resource type="Texture2D" path="res://mods/vs_silver/covers/estilo/bad.png" id="1_v3ocj"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/covers/estilo/combo.png" id="2_kfdya"]
+[ext_resource type="AudioStream" path="res://mods/vs_silver/covers/estilo/intro3.ogg" id="3_mp044"]
+[ext_resource type="AudioStream" path="res://mods/vs_silver/covers/estilo/intro2.ogg" id="4_a4gtm"]
+[ext_resource type="AudioStream" path="res://mods/vs_silver/covers/estilo/intro1.ogg" id="5_4f3pj"]
+[ext_resource type="AudioStream" path="res://mods/vs_silver/covers/estilo/introGo.ogg" id="6_5fhlj"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/covers/estilo/ready.png" id="7_duu8i"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/covers/estilo/set.png" id="8_d32qr"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/covers/estilo/go.png" id="9_r5xbp"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/covers/estilo/good.png" id="10_i6pj0"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/covers/estilo/sick.png" id="11_fj5ns"]
+[ext_resource type="PackedScene" path="res://mods/vs_silver/menus/pausa.tscn" id="12_0q6gp"]
+[ext_resource type="Script" path="res://engine/gameplay/huds/hud_skin.gd" id="13_w3yhh"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/covers/estilo/shit.png" id="14_b8yoe"]
+
+[resource]
+script = ExtResource("13_w3yhh")
+marvelous = ExtResource("11_fj5ns")
+sick = ExtResource("11_fj5ns")
+good = ExtResource("10_i6pj0")
+bad = ExtResource("1_v3ocj")
+shit = ExtResource("14_b8yoe")
+combo_atlas = ExtResource("2_kfdya")
+countdown_textures = Array[Texture2D]([null, ExtResource("7_duu8i"), ExtResource("8_d32qr"), ExtResource("9_r5xbp")])
+countdown_sounds = Array[AudioStream]([ExtResource("3_mp044"), ExtResource("4_a4gtm"), ExtResource("5_4f3pj"), ExtResource("6_5fhlj")])
+pause_menu = ExtResource("12_0q6gp")

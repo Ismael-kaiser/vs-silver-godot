@@ -1,0 +1,77 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://engine/gameplay/stages/stage.gd" id="1_5orr7"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/covers/escenarios/castillo_rojo/vareltBG.png" id="2_n8gcg"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/covers/escenarios/castillo_rojo/vareltBGlight.png" id="3_4wk2g"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/covers/escenarios/castillo_rojo/vareltBGlight2.png" id="4_lxaiu"]
+[ext_resource type="Script" path="res://engine/gameplay/stages/character_preview.gd" id="5_mce3c"]
+
+[node name="Stage" type="Node2D" unique_id=1205722190 node_paths=PackedStringArray("spawn_spectator", "spawn_player", "spawn_opponent")]
+script = ExtResource("1_5orr7")
+default_zoom = 0.65
+spawn_spectator = NodePath("SpectatorSpawn")
+spawn_player = NodePath("PlayerSpawn")
+spawn_opponent = NodePath("OpponentSpawn")
+
+[node name="Negro" type="ColorRect" parent="." unique_id=2051094462]
+z_index = -20
+offset_left = -4000.0
+offset_top = -4000.0
+offset_right = 6000.0
+offset_bottom = 5000.0
+color = Color(0, 0, 0, 1)
+
+[node name="Bg" type="Sprite2D" parent="." unique_id=461734101]
+z_index = -10
+position = Vector2(-600, -300)
+texture = ExtResource("2_n8gcg")
+centered = false
+metadata/scroll = 0.9
+metadata/base = Vector2(-600, -300)
+
+[node name="Light" type="Sprite2D" parent="." unique_id=1922733494]
+modulate = Color(1, 1, 1, 0)
+z_index = -9
+position = Vector2(-600, -300)
+texture = ExtResource("3_4wk2g")
+centered = false
+metadata/scroll = 0.9
+metadata/base = Vector2(-600, -300)
+
+[node name="Light22" type="Sprite2D" parent="." unique_id=1189872229]
+z_index = -8
+position = Vector2(-600, -300)
+texture = ExtResource("4_lxaiu")
+centered = false
+metadata/scroll = 0.9
+metadata/base = Vector2(-600, -300)
+
+[node name="SpectatorSpawn" type="Marker2D" parent="." unique_id=1899541762 node_paths=PackedStringArray("custom_camera_offset")]
+z_index = 10
+position = Vector2(553, 416)
+script = ExtResource("5_mce3c")
+character_path = "res://mods/vs_silver/covers/personajes/gf_var/gf_var.tscn"
+custom_camera_offset = NodePath("CameraOffset")
+
+[node name="CameraOffset" type="Marker2D" parent="SpectatorSpawn" unique_id=1928417420]
+position = Vector2(441.25, 358.25)
+
+[node name="OpponentSpawn" type="Marker2D" parent="." unique_id=1453139958 node_paths=PackedStringArray("custom_camera_offset")]
+z_index = 20
+position = Vector2(160, 270)
+script = ExtResource("5_mce3c")
+character_path = "res://mods/vs_silver/covers/personajes/varelt/varelt.tscn"
+custom_camera_offset = NodePath("CameraOffset")
+
+[node name="CameraOffset" type="Marker2D" parent="OpponentSpawn" unique_id=1631124985]
+position = Vector2(523, 372.5)
+
+[node name="PlayerSpawn" type="Marker2D" parent="." unique_id=1868861982 node_paths=PackedStringArray("custom_camera_offset")]
+z_index = 30
+position = Vector2(1200, 800)
+script = ExtResource("5_mce3c")
+character_path = "res://mods/vs_silver/covers/personajes/bf_var/bf_var.tscn"
+custom_camera_offset = NodePath("CameraOffset")
+
+[node name="CameraOffset" type="Marker2D" parent="PlayerSpawn" unique_id=425176089]
+position = Vector2(105.5, 106)

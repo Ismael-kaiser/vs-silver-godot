@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://7oc70lsk37s8"]
+
+[ext_resource type="Script" uid="uid://bn5n82vuwrrl8" path="res://engine/gameplay/stages/stage.gd" id="1_qyfhk"]
+[ext_resource type="Texture2D" uid="uid://cepar12kr8vt4" path="res://mods/vs_silver/stages/silver_sunset/cielo.png" id="2_8xroe"]
+[ext_resource type="Texture2D" uid="uid://bkeimvvvsisl3" path="res://mods/vs_silver/stages/silver_sunset/nubes.png" id="3_gkq51"]
+[ext_resource type="Texture2D" uid="uid://dnmb3ci7lpoq7" path="res://mods/vs_silver/stages/silver_sunset/mar.png" id="4_2108i"]
+[ext_resource type="Texture2D" uid="uid://d2krwiyn85nfl" path="res://mods/vs_silver/stages/silver_sunset/edificios.png" id="5_ty4l1"]
+[ext_resource type="Texture2D" uid="uid://dfdhss34555ok" path="res://mods/vs_silver/stages/silver_sunset/arena.png" id="6_6c1e7"]
+[ext_resource type="Texture2D" uid="uid://cts7l3vinbrgs" path="res://mods/vs_silver/stages/silver_sunset/madera.png" id="7_jxmm2"]
+[ext_resource type="Script" uid="uid://dvnwbtnvi747m" path="res://engine/gameplay/stages/character_preview.gd" id="8_o40it"]
+
+[node name="Stage" type="Node2D" unique_id=2123395241 node_paths=PackedStringArray("spawn_spectator", "spawn_player", "spawn_opponent")]
+script = ExtResource("1_qyfhk")
+default_zoom = 0.42
+spawn_spectator = NodePath("SpectatorSpawn")
+spawn_player = NodePath("PlayerSpawn")
+spawn_opponent = NodePath("OpponentSpawn")
+
+[node name="Cielo" type="Parallax2D" parent="." unique_id=1062266803]
+z_index = 5
+scroll_scale = Vector2(0.75, 0.75)
+
+[node name="Sprite" type="Sprite2D" parent="Cielo" unique_id=1712039958]
+position = Vector2(-1650, -850)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("2_8xroe")
+centered = false
+
+[node name="Nubes" type="Parallax2D" parent="." unique_id=152235528]
+z_index = 10
+scroll_scale = Vector2(0.85, 0.85)
+
+[node name="Sprite" type="Sprite2D" parent="Nubes" unique_id=1446321336]
+position = Vector2(-1700, -509.86)
+scale = Vector2(1.18, 1.18)
+texture = ExtResource("3_gkq51")
+centered = false
+
+[node name="Mar" type="Parallax2D" parent="." unique_id=168261285]
+z_index = 15
+scroll_scale = Vector2(0.9, 0.9)
+
+[node name="Sprite" type="Sprite2D" parent="Mar" unique_id=1332910904]
+position = Vector2(-1800, 71.4)
+scale = Vector2(1.16, 1.16)
+texture = ExtResource("4_2108i")
+centered = false
+
+[node name="Edificios" type="Parallax2D" parent="." unique_id=648932038]
+z_index = 20
+scroll_scale = Vector2(0.95, 0.95)
+
+[node name="Sprite" type="Sprite2D" parent="Edificios" unique_id=1797747884]
+position = Vector2(-1703, -606.9)
+scale = Vector2(1.1, 1.1)
+texture = ExtResource("5_ty4l1")
+centered = false
+
+[node name="Arena" type="Parallax2D" parent="." unique_id=208631752]
+z_index = 25
+scroll_scale = Vector2(0.97, 0.97)
+
+[node name="Sprite" type="Sprite2D" parent="Arena" unique_id=318229926]
+position = Vector2(-1760, 586.84)
+scale = Vector2(1.16, 1.16)
+texture = ExtResource("6_6c1e7")
+centered = false
+
+[node name="Madera" type="Parallax2D" parent="." unique_id=1430870359]
+z_index = 30
+scroll_scale = Vector2(0.97, 0.97)
+
+[node name="Sprite" type="Sprite2D" parent="Madera" unique_id=1631991486]
+position = Vector2(-1760, 380.96)
+scale = Vector2(1.12, 1.12)
+texture = ExtResource("7_jxmm2")
+centered = false
+
+[node name="SpectatorSpawn" type="Marker2D" parent="." unique_id=662790587 node_paths=PackedStringArray("custom_camera_offset")]
+z_index = 100
+position = Vector2(491.87, 848.01)
+script = ExtResource("8_o40it")
+character_path = "res://mods/vs_silver/characters/silver_gf/silver_gf.tscn"
+custom_camera_offset = NodePath("CameraOffset")
+
+[node name="CameraOffset" type="Marker2D" parent="SpectatorSpawn" unique_id=1599899040]
+position = Vector2(0, -228.8)
+
+[node name="PlayerSpawn" type="Marker2D" parent="." unique_id=757784127 node_paths=PackedStringArray("custom_camera_offset")]
+z_index = 300
+position = Vector2(971.38, 945.59)
+script = ExtResource("8_o40it")
+character_path = "res://mods/vs_silver/characters/silver_bf/silver_bf.tscn"
+custom_camera_offset = NodePath("CameraOffset")
+
+[node name="CameraOffset" type="Marker2D" parent="PlayerSpawn" unique_id=2118849127]
+position = Vector2(-26.38, -361.85733)
+
+[node name="OpponentSpawn" type="Marker2D" parent="." unique_id=1955503206 node_paths=PackedStringArray("custom_camera_offset")]
+z_index = 200
+position = Vector2(-27.99, 933.14)
+script = ExtResource("8_o40it")
+character_path = "res://mods/vs_silver/characters/silver/silver.tscn"
+custom_camera_offset = NodePath("CameraOffset")
+
+[node name="CameraOffset" type="Marker2D" parent="OpponentSpawn" unique_id=287922166]
+position = Vector2(-22.01, -333.14523)

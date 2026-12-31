@@ -1,0 +1,365 @@
+[gd_scene format=3 uid="uid://t5riy2on0hbv"]
+
+[ext_resource type="Script" uid="uid://dpcwbjrdb1it6" path="res://mods/vs_silver/vista/linea.gd" id="1_mf4rv"]
+[ext_resource type="AudioStream" uid="uid://bi0pwinbcgqg2" path="res://mods/vs_silver/songs/absolution/tracks/Inst.ogg" id="2_j45tu"]
+[ext_resource type="AudioStream" uid="uid://dpnpk0aphbxx3" path="res://mods/vs_silver/songs/absolution/tracks/Voices-silver-bf.ogg" id="3_gu3d2"]
+
+[sub_resource type="Animation" id="Animation_u2vuu"]
+length = 157.71875
+step = 0.10714286
+markers = [{
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"1 BF",
+"time": 0.0
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"2 Silver",
+"time": 3.428571
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"3 BF",
+"time": 6.857143
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"4 Silver",
+"time": 10.285714
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"5 BF",
+"time": 12.0
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"6 Silver",
+"time": 13.714286
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"7 BF",
+"time": 20.571429
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"8 Silver",
+"time": 27.428571
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"9 BF",
+"time": 34.285714
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"10 Silver",
+"time": 41.142857000000006
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"11 BF",
+"time": 44.571428999999995
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"12 Silver",
+"time": 48.0
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"13 BF",
+"time": 51.428571000000005
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"14 Silver",
+"time": 54.857142999999994
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"15 BF",
+"time": 61.714286
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"16 Silver",
+"time": 68.57142900000001
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"17 BF",
+"time": 75.42857099999999
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"18 Silver",
+"time": 82.28571400000001
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"19 BF",
+"time": 85.71428599999999
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"20 Silver",
+"time": 89.142857
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"21 BF",
+"time": 92.571429
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"22 Silver",
+"time": 96.0
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"23 BF",
+"time": 99.428571
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"24 Silver",
+"time": 102.857143
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"25 BF",
+"time": 106.285714
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"26 Silver",
+"time": 109.714286
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"27 BF",
+"time": 111.428571
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"28 Silver",
+"time": 113.142857
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"29 BF",
+"time": 118.285714
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"30 Silver",
+"time": 121.714286
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"31 BF",
+"time": 126.857143
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"32 Silver",
+"time": 130.285714
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"33 BF",
+"time": 133.714286
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"34 Silver",
+"time": 137.142857
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"35 BF",
+"time": 138.857143
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"36 Silver",
+"time": 140.571429
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"37 BF",
+"time": 144.0
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"38 Silver",
+"time": 145.714286
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"39 BF",
+"time": 147.428571
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"40 Silver",
+"time": 149.142857
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"41 BF",
+"time": 154.285714
+}]
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:segundo")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 157.71875),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 157.71875]
+}
+tracks/1/type = "audio"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Musica")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("2_j45tu")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/1/use_blend = true
+tracks/2/type = "audio"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Voces")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("3_gu3d2")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/2/use_blend = true
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:camara_x")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath(".:camara_y")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath(".:camara_acerca")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath(".:camara_giro")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath(".:flechas_x")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath(".:flechas_y")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath(".:oscuro")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath(".:orillas")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath(".:gris")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath(".:distorsion")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath(".:interfaz")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_p0coc"]
+_data = {
+&"cancion": SubResource("Animation_u2vuu")
+}
+
+[node name="Linea" type="Node2D" unique_id=1704392739]
+script = ExtResource("1_mf4rv")
+cancion = "absolution"
+segundo = 151.39554400803692
+
+[node name="Tiempo" type="AnimationPlayer" parent="." unique_id=1913280129]
+libraries/ = SubResource("AnimationLibrary_p0coc")
+
+[node name="Musica" type="AudioStreamPlayer" parent="." unique_id=1817328105]
+
+[node name="Voces" type="AudioStreamPlayer" parent="." unique_id=2132023446]

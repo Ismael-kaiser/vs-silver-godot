@@ -16,9 +16,9 @@ var events_index := 0
 
 
 func _ready() -> void:
-	if Game.instance:
-		Game.instance.chart_loaded.connect(_on_chart_loaded)
-		Game.instance.ready_post.connect(prepare_events)
+	Pipes.attach_events(self)
+	Pipes.chart_loaded.connect(_on_chart_loaded)
+	Pipes.ready_post.connect(prepare_events)
 
 
 func _process(_delta: float) -> void:

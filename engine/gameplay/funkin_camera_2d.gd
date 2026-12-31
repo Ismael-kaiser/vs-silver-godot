@@ -56,15 +56,19 @@ func _ready() -> void:
 	if camera_zoom != Vector2.INF and persistent_zoom:
 		zoom = camera_zoom
 
-	if game:
-		game.ready_post.connect(_on_game_ready_post)
-		game.back_to_menus.connect(_on_game_back_to_menus)
-
-	var event_manager: EventManager = get_tree().get_first_node_in_group(&"EventManager")
-	if event_manager:
-		event_manager.event_hit.connect(_on_event_hit)
+	Pipes.ready_post.connect(_on_game_ready_post)
+	Pipes.back_to_menus.connect(_on_game_back_to_menus)
+	Pipes.event_hit.connect(_on_event_hit)
 
 	Conductor.beat_hit.connect(_on_beat_hit)
+
+
+## VS Silver: if the camera is moved to another parent (e.g. its own render viewport), it leaves and
+## re-enters the tree; _ready does not run again, so it registers itself here as the game camera again.
+func _enter_tree() -> void:
+	if not instance:
+		instance = self
+	Pipes.camera_ready.emit(self)
 
 
 func _exit_tree() -> void:

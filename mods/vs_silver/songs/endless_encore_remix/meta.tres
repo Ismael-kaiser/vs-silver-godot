@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SongMetadata" format=3]
+
+[ext_resource type="Resource" path="res://mods/vs_silver/characters/silver/icon.tres" id="1_kkpsb"]
+[ext_resource type="Script" path="res://engine/gameplay/songs/metadata.gd" id="2_dluwh"]
+
+[resource]
+script = ExtResource("2_dluwh")
+display_name = &"Endless Encore Remix"
+icon = ExtResource("1_kkpsb")
+difficulties = PackedStringArray("easy", "normal", "hard")

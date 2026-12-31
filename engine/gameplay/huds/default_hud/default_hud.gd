@@ -42,7 +42,7 @@ signal downscroll_changed(downscroll: bool)
 func _ready() -> void:
 	if is_instance_valid(Game.instance):
 		game = Game.instance
-		game.hud_setup.connect(_on_setup)
+		Pipes.hud_setup.connect(_on_setup)
 	else:
 		process_mode = Node.PROCESS_MODE_DISABLED
 		return

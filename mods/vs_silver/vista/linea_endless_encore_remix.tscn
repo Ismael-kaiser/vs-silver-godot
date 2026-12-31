@@ -1,0 +1,320 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://mods/vs_silver/vista/linea.gd" id="1_ktax7"]
+[ext_resource type="AudioStream" path="res://mods/vs_silver/songs/endless_encore_remix/tracks/Inst.ogg" id="2_p6re5"]
+[ext_resource type="AudioStream" path="res://mods/vs_silver/songs/endless_encore_remix/tracks/Voices-silver-bf.ogg" id="3_fy1h3"]
+
+[sub_resource type="Animation" id="Animation_ixgqt"]
+length = 156.60997
+step = 0.094936706
+markers = [{
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"1 Silver",
+"time": 0.0
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"2 BF",
+"time": 13.670886000000001
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"3 Silver",
+"time": 25.822785
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"4 BF",
+"time": 31.898734
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"5 Silver",
+"time": 33.417722000000005
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"6 BF",
+"time": 34.936709
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"7 Silver",
+"time": 36.455696
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"8 BF",
+"time": 37.974684
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"9 Silver",
+"time": 44.050633000000005
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"10 BF",
+"time": 48.607595
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"11 Silver",
+"time": 50.126582
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"12 BF",
+"time": 62.278481
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"13 Silver",
+"time": 74.43038
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"14 BF",
+"time": 82.025316
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"15 Silver",
+"time": 88.10126600000001
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"16 BF",
+"time": 94.17721499999999
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"17 Silver",
+"time": 100.253165
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"18 BF",
+"time": 106.329114
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"19 Silver",
+"time": 112.405063
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"20 BF",
+"time": 118.481013
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"21 Silver",
+"time": 126.075949
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"22 BF",
+"time": 132.15189900000001
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"23 Silver",
+"time": 138.227848
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"24 BF",
+"time": 144.303797
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"25 Silver",
+"time": 153.417722
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"26 BF",
+"time": 162.531646
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"27 Silver",
+"time": 164.050633
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"28 BF",
+"time": 167.088608
+}, {
+"color": Color(0.85, 0.95, 1, 1),
+"name": &"29 Silver",
+"time": 168.607595
+}, {
+"color": Color(0.3, 0.7, 1, 1),
+"name": &"30 BF",
+"time": 170.12658199999998
+}]
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:segundo")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 156.60997),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 156.60997]
+}
+tracks/1/type = "audio"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Musica")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("2_p6re5")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/1/use_blend = true
+tracks/2/type = "audio"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Voces")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("3_fy1h3")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/2/use_blend = true
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:camara_x")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath(".:camara_y")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath(".:camara_acerca")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath(".:camara_giro")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath(".:flechas_x")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath(".:flechas_y")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath(".:oscuro")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath(".:orillas")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath(".:gris")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath(".:distorsion")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath(".:interfaz")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ahx0a"]
+_data = {
+&"cancion": SubResource("Animation_ixgqt")
+}
+
+[node name="Linea" type="Node2D" unique_id=945228989]
+script = ExtResource("1_ktax7")
+cancion = "endless_encore_remix"
+
+[node name="Tiempo" type="AnimationPlayer" parent="." unique_id=2113845801]
+libraries/ = SubResource("AnimationLibrary_ahx0a")
+
+[node name="Musica" type="AudioStreamPlayer" parent="." unique_id=1454139646]
+
+[node name="Voces" type="AudioStreamPlayer" parent="." unique_id=1646379395]

@@ -24,7 +24,7 @@ func _on_hud_setup() -> void:
 	if game.metadata.skip_countdown:
 		do_countdown = false
 
-	game.ready_post.connect(_ready_post)
+	Pipes.ready_post.connect(_ready_post)
 	Conductor.beat_hit.connect(_on_beat_hit)
 
 	if not hud_skin:

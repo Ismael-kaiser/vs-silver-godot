@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SongMetadata" format=3]
+
+[ext_resource type="Resource" path="res://mods/vs_silver/characters/silver/icon.tres" id="1_cbmdo"]
+[ext_resource type="Script" path="res://engine/gameplay/songs/metadata.gd" id="2_5yqnb"]
+
+[resource]
+script = ExtResource("2_5yqnb")
+display_name = &"Sunset"
+icon = ExtResource("1_cbmdo")
+difficulties = PackedStringArray("easy", "normal", "hard")

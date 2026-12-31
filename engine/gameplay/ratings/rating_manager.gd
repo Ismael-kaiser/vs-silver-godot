@@ -38,8 +38,8 @@ var _total_notes_hit := 0
 
 
 func _ready() -> void:
-	if Game.instance:
-		Game.instance.song_finished.connect(_on_song_finished)
+	Pipes.attach_ratings(self)
+	Pipes.song_finished.connect(_on_song_finished)
 
 
 func _process(_delta: float) -> void:
@@ -138,6 +138,10 @@ func _died() -> void:
 
 
 func _on_song_finished() -> void:
+	# VS Silver: with autoplay on, no record is saved.
+	var game_node: Game = Game.instance
+	if is_instance_valid(game_node) and game_node.strumlines.has(&"player") and game_node.strumlines[&"player"].cpu:
+		return
 	var song: StringName = Game.load_settings[&"song_name"]
 	var difficulty: StringName = Game.load_settings[&"song_difficulty"]
 

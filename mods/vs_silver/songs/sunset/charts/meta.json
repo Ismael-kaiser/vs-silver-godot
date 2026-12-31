@@ -1,0 +1,47 @@
+{
+ "version": "2.2.4",
+ "songName": "Sunset",
+ "artist": "Chitogamess",
+ "charter": "Damon Nightmares, Chitogamess",
+ "offsets": {},
+ "playData": {
+  "songVariations": [],
+  "difficulties": [
+   "easy",
+   "normal",
+   "hard"
+  ],
+  "characters": {
+   "player": "silver-bf",
+   "girlfriend": "silver-gf",
+   "opponent": "silver",
+   "playerVocals": [
+    "silver-bf"
+   ],
+   "opponentVocals": []
+  },
+  "stage": "silver-sunset",
+  "noteStyle": "silver",
+  "ratings": {
+   "easy": 3,
+   "normal": 7,
+   "hard": 9
+  },
+  "album": "silver"
+ },
+ "generatedBy": "convertir.py",
+ "timeChanges": [
+  {
+   "t": 0.0,
+   "bpm": 160,
+   "n": 4,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4,
+    4
+   ]
+  }
+ ]
+}

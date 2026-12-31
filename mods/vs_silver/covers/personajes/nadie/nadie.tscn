@@ -1,0 +1,105 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://engine/gameplay/characters/character.gd" id="1_g2p7m"]
+[ext_resource type="Script" path="res://engine/gameplay/characters/health_icon.gd" id="2_5lxkk"]
+
+[sub_resource type="Resource" id="Resource_anmkb"]
+script = ExtResource("2_5lxkk")
+
+[sub_resource type="Image" id="Image_80cch"]
+data = {
+"data": PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
+"format": "RGBA8",
+"height": 2,
+"mipmaps": false,
+"width": 2
+}
+
+[sub_resource type="ImageTexture" id="ImageTexture_guui1"]
+image = SubResource("Image_80cch")
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wuotc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("ImageTexture_guui1")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_hhckk"]
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"idle"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite:offset")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sprite")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"pause"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dxm8s"]
+_data = {
+&"idle": SubResource("Animation_hhckk")
+}
+
+[node name="Nadie" type="Node2D" unique_id=1244339566 node_paths=PackedStringArray("sprite", "animation_player", "camera_offset")]
+script = ExtResource("1_g2p7m")
+sprite = NodePath("Sprite")
+animation_player = NodePath("AnimationPlayer")
+camera_offset = NodePath("CameraOffset")
+icon = SubResource("Resource_anmkb")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=908851319]
+sprite_frames = SubResource("SpriteFrames_wuotc")
+animation = &"idle"
+centered = false
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=509773943]
+libraries/ = SubResource("AnimationLibrary_dxm8s")
+
+[node name="CameraOffset" type="Marker2D" parent="." unique_id=1517880567]

@@ -1,0 +1,47 @@
+{
+ "version": "2.2.4",
+ "songName": "Endless Encore Remix",
+ "artist": "Chitogamess",
+ "charter": "Damon Nightmares, Chitogamess",
+ "offsets": {},
+ "playData": {
+  "songVariations": [],
+  "difficulties": [
+   "easy",
+   "normal",
+   "hard"
+  ],
+  "characters": {
+   "player": "silver-bf",
+   "girlfriend": "silver-gf",
+   "opponent": "silver",
+   "playerVocals": [
+    "silver-bf"
+   ],
+   "opponentVocals": []
+  },
+  "stage": "silver-nightfall",
+  "noteStyle": "silver",
+  "ratings": {
+   "easy": 3,
+   "normal": 7,
+   "hard": 11
+  },
+  "album": "silver"
+ },
+ "generatedBy": "convertir.py",
+ "timeChanges": [
+  {
+   "t": 0.0,
+   "bpm": 158,
+   "n": 4,
+   "d": 4,
+   "bt": [
+    4,
+    4,
+    4,
+    4
+   ]
+  }
+ ]
+}

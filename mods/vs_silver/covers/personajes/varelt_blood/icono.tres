@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="HealthIcon" format=3]
+
+[ext_resource type="Script" path="res://engine/gameplay/characters/health_icon.gd" id="1_bgk1o"]
+[ext_resource type="Texture2D" path="res://mods/vs_silver/covers/personajes/varelt_blood/icono.png" id="2_gbecd"]
+
+[resource]
+script = ExtResource("1_bgk1o")
+texture = ExtResource("2_gbecd")
+color = Color(0.41960785, 0, 0.13725491, 1)
