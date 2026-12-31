@@ -17,3 +17,13 @@ bin/
 
 # macOS stuf
 **.DS_Store
+
+
+# compilados: nunca se suben
+*.apk
+*.aab
+*.exe
+*.app/
+*.pck
+*.zip
+*.dmg
